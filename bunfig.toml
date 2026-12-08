@@ -1,0 +1,5 @@
+# Supply-chain guard: only resolve package versions published at least 7 days
+# ago (value is in seconds), so freshly compromised releases age out before we
+# can pick them up. Bun does not read min-release-age from .npmrc.
+[install]
+minimumReleaseAge = 604800
